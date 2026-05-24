@@ -1,0 +1,15 @@
+{
+  "description": "数学计算任务集",
+  "tasks": [
+    {
+      "id": "math_001",
+      "question": "What is 2 + 2?",
+      "expected": "4"
+    },
+    {
+      "id": "math_002",
+      "question": "Calculate 15 * 3",
+      "expected": "45"
+    }
+  ]
+}

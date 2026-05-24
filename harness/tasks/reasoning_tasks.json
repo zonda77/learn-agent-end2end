@@ -1,0 +1,10 @@
+{
+  "description": "逻辑推理任务集",
+  "tasks": [
+    {
+      "id": "reason_001",
+      "question": "If all A are B, and some B are C, can we conclude some A are C?",
+      "expected": "No"
+    }
+  ]
+}
